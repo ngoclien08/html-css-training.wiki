@@ -1,35 +1,35 @@
 # Mobile-first và Desktop-first
-## Định nghĩa:
+## Definition:
 1. Mobile-first
-Mobile-irst là một phương pháp thiết kế web bắt đầu từ các thiết bị di động và sau đó mở rộng đến các thiết bị có màn hình lớn hơn. Phương pháp này ưu tiên trải nghiệm người dùng trên di động trước tiên.
+Mobile-first is a web design approach that starts with mobile devices and then expands to larger screens. This method prioritizes the user experience on mobile devices first.
 
 2. Desktop-first
-Desktop-first là phương pháp ngược lại, bắt đầu thiết kế cho các thiết bị desktop trước, sau đó giảm dần kích thước cho các thiết bị di động. Phương pháp này thường áp dụng cho các dự án có đối tượng người dùng chủ yếu sử dụng máy tính để bàn.
+Desktop-first is the opposite approach, beginning the design for desktop devices and then scaling down for mobile devices. This method is often applied to projects where the primary user base uses desktop computers.
 
-## Đặc điểm kỹ thuật:
+## Specification:
 1. Mobile-first
-- Mobile-First bắt đầu với các kiểu dáng dành cho thiết bị di động, sau đó mở rộng ra các kích thước lớn hơn. Điều này có nghĩa là bạn sẽ áp dụng các quy tắc CSS cho màn hình nhỏ trước tiên, rồi sử dụng media queries để điều chỉnh cho các thiết bị lớn hơn.
-- Sử Dụng Media Queries từ nhỏ đến lớn (từ di động lên desktop), ví dụ:
+- Mobile-first starts with designs for mobile devices and then expands to larger sizes. This means you will apply CSS rules for small screens first, and then use media queries to adjust for larger devices.
+- Use media queries from small to large (from mobile to desktop), for example
 @media (min-width: 768px) /* Quy tắc cho tablet và desktop */ 
 @media (min-width: 1024px) /* Quy tắc cho desktop lớn */ 
-- Tối ưu hóa tải trang:
-Nội dung nhẹ hơn và hình ảnh được tối ưu hóa cho tốc độ tải nhanh trên mạng di động. Việc giảm kích thước tệp và sử dụng các định dạng hình ảnh nén là rất quan trọng.
-- Trải nghiệm người dùng:
-Tập trung vào việc tối giản giao diện và điều hướng. Các yếu tố như nút bấm lớn hơn và khoảng cách hợp lý giữa các phần tử giúp người dùng dễ dàng tương tác trên màn hình nhỏ.
+- Page Load Optimization:
+Content is lighter and images are optimized for fast loading on mobile networks. Reducing file sizes and using compressed image formats is crucial.
+- User Experience:
+Focus on simplifying the interface and navigation. Elements like larger buttons and reasonable spacing between components help users interact easily on small screens.
 
 2. Desktop-first
-- Desktop-First bắt đầu với thiết kế dành cho màn hình lớn. Các kiểu dáng được phát triển trước cho desktop, và sau đó giảm dần cho các thiết bị nhỏ hơn bằng cách sử dụng media queries.
-- Sử Dụng Media Queries từ lớn đến nhỏ (từ desktop xuống di động)
+- Desktop-First Desktop-first begins with designs for large screens. Layouts are developed first for desktops, and then scaled down for smaller devices using media queries.
+- Use media queries from large to small (from desktop to mobile), for example:
 @media (max-width: 767px) /*Quy tắc cho di động /*
 @media (max-width: 1024px) /* Quy tắc cho tablet */ 
-- Nội dung phong phú:
-Thiết kế có thể bao gồm nhiều hình ảnh, video và nội dung phong phú hơn vì có không gian màn hình lớn hơn. Điều này có thể dẫn đến việc tải nhiều tài nguyên hơn, ảnh hưởng đến tốc độ tải trang trên thiết bị di động.
-- Trải nghiệm người dùng:
-Giao diện có thể phức tạp hơn với nhiều tùy chọn và thông tin, điều này có thể làm cho người dùng trên thiết bị di động gặp khó khăn khi tương tác nếu không được tối ưu hóa.
-- Chuyển đổi sang di động:
-Khi chuyển đổi sang thiết bị nhỏ hơn, các yếu tố có thể cần phải được ẩn đi hoặc thay đổi để phù hợp với không gian hạn chế. Điều này có thể dẫn đến việc phải điều chỉnh nhiều hơn trong quá trình phát triển.
+- Rich Content:
+The design may include more images, videos, and richer content due to the larger screen space. This can lead to loading more resources, which may affect page loading speed on mobile devices.
+- User Experience:
+The interface can be more complex with many options and information, which may make it difficult for mobile users to interact if not optimized.
+- Adapting to Mobile:
+When transitioning to smaller devices, elements may need to be hidden or adjusted to fit the limited space. This may require more adjustments during the development process.
 
-## Ví dụ code:
+## Example:
 1. Mobile-first
 
 <!DOCTYPE html>
