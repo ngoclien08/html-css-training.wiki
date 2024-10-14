@@ -56,8 +56,8 @@ Khi chuyển đổi sang thiết bị nhỏ hơn, các yếu tố có thể cầ
     </style>
 </head>
 <body>
-    <h1>Chào mừng đến với Mobile-First</h1>
-    <p>Nội dung được tối ưu cho thiết bị di động.</p>
+    <h1>Starting with Mobile-First</h1>
+    <p>A web design methodology that starts with the mobile version before expanding to larger screen sizes</p>
 </body>
 </html>
 
@@ -69,7 +69,7 @@ Khi chuyển đổi sang thiết bị nhỏ hơn, các yếu tố có thể cầ
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desktop-First Example</title>
+    <title>Desktop-First</title>
     <style>
         body {
             font-size: 16px;
@@ -88,8 +88,8 @@ Khi chuyển đổi sang thiết bị nhỏ hơn, các yếu tố có thể cầ
     </style>
 </head>
 <body>
-    <h1>Chào mừng đến với Desktop-First</h1>
-    <p>Nội dung được tối ưu cho thiết bị desktop.</p>
+    <h1>Starting with Desktop-First</h1>
+    <p>A web design methodology that prioritizes the desktop version before adapting it for smaller screens</p>
 </body>
 </html>
 
