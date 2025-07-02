@@ -10,8 +10,8 @@ Desktop-first is the opposite approach, beginning the design for desktop devices
 1. Mobile-first
 - Mobile-first starts with designs for mobile devices and then expands to larger sizes. This means you will apply CSS rules for small screens first, and then use media queries to adjust for larger devices.
 - Use media queries from small to large (from mobile to desktop), for example
-@media (min-width: 768px) /* Quy tắc cho tablet và desktop */ 
-@media (min-width: 1024px) /* Quy tắc cho desktop lớn */ 
+@media (min-width: 768px) 
+@media (min-width: 1024px) 
 - Page Load Optimization:
 Content is lighter and images are optimized for fast loading on mobile networks. Reducing file sizes and using compressed image formats is crucial.
 - User Experience:
@@ -20,8 +20,8 @@ Focus on simplifying the interface and navigation. Elements like larger buttons 
 2. Desktop-first
 - Desktop-First Desktop-first begins with designs for large screens. Layouts are developed first for desktops, and then scaled down for smaller devices using media queries.
 - Use media queries from large to small (from desktop to mobile), for example:
-@media (max-width: 767px) /*Quy tắc cho di động /*
-@media (max-width: 1024px) /* Quy tắc cho tablet */ 
+@media (max-width: 767px) 
+@media (max-width: 1024px) 
 - Rich Content:
 The design may include more images, videos, and richer content due to the larger screen space. This can lead to loading more resources, which may affect page loading speed on mobile devices.
 - User Experience:
